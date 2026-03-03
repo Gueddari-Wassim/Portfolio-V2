@@ -1,0 +1,55 @@
+import type { Metadata } from "next";
+import { Poppins } from "next/font/google";
+import "./globals.css";
+import Navbar from "./_component/navbar";
+import { ContactProvider } from "./_context/contact-context";
+import ContactDialog from "./_component/contact-dialog";
+
+import { GoogleAnalytics } from "@next/third-parties/google";
+
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
+});
+
+export const metadata: Metadata = {
+  title: "Wassim Gueddari - Software Developer & Consultant",
+  description:
+    "Portfolio of Wassim Gueddari, a passionate Software Developer and Consultant specializing in building scalable web applications and delivering innovative solutions.",
+  keywords: [
+    "Software Developer",
+    "Consultant",
+    "Freelance",
+    "Freelancer",
+    "Portfolio",
+    "Developer",
+    "Web Development",
+    "AI Integration",
+    "Mobile Apps",
+    "Backend Automation",
+    "Frontend Development",
+    "Wassim Gueddari",
+    "Software Consultant",
+  ],
+  authors: [{ name: "Wassim Gueddari" }],
+  creator: "Wassim Gueddari",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body className={`${poppins.className} antialiased`}>
+        <GoogleAnalytics gaId="G-PDRXQEF0JD" />
+        <ContactProvider>
+          <Navbar />
+          {children}
+          <ContactDialog />
+        </ContactProvider>
+      </body>
+    </html>
+  );
+}
