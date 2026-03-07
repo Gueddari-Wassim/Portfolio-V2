@@ -5,12 +5,12 @@ import Image from "next/image";
 import { Figma, Code, Sparkles, Layout } from "lucide-react";
 
 // Imports for assets
-import cardsImg from "./assets/cards.png";
 import pcMockup1 from "./assets/pcmockup1.png";
 import pcMockup2 from "./assets/pcmockup2.png";
-import phoneMockup1 from "./assets/phonemockup1.png";
+import pcMockup3 from "./assets/pcmockup3.png";
+import phoneMockup2 from "./assets/phonemockup2.png";
 
-export default function SolugentShowcase() {
+export default function EmployraShowcase() {
   return (
     <main className="min-h-screen bg-[#fcfcfc]">
       {/* Hero Section */}
@@ -19,14 +19,13 @@ export default function SolugentShowcase() {
         <div className="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-6xl font-bold mb-6 tracking-tight">
-              Solugent
+              Employra
             </h1>
             <p className="text-xl md:text-2xl text-[#5f564b] leading-relaxed mb-8">
-              Streamlining the tendering process with AI-powered solutions and
-              engaging user experiences.
+              Connecting job seekers with employers through an intuitive platform.
             </p>
             <div className="flex flex-wrap gap-3">
-              {["Next.js", "Tailwind CSS", "Figma", "Interactive UI"].map(
+              {["React.js", "Tailwind CSS","Node.js","PostgreSQL","Prisma ORM", "Figma"].map(
                 (tag) => (
                   <span
                     key={tag}
@@ -54,18 +53,18 @@ export default function SolugentShowcase() {
                 Crafting the Vision
               </h2>
               <p className="text-gray-600 text-lg leading-relaxed">
-                I started by designing comprehensive mockups in Figma, focusing
-                on a clean, professional aesthetic that builds trust with
-                business clients. The goal was to simplify complex tendering
-                workflows into intuitive interfaces.
+                I started by designing comprehensive mockups in Figma, 
+                focusing on a clean, professional aesthetic that builds trust 
+                with job seekers and employers. The goal was to simplify complex
+                hiring workflows into intuitive interfaces.
               </p>
             </div>
             <div className="relative">
               <Image
                 placeholder="blur"
-                width={500}
-                height={500}
-                src={pcMockup1}
+                width={900}
+                height={900}
+                src={pcMockup2}
                 alt="Solugent Landing Page Design"
                 className="w-full h-auto"
               />
@@ -79,7 +78,7 @@ export default function SolugentShowcase() {
                 placeholder="blur"
                 width={500}
                 height={500}
-                src={pcMockup2}
+                src={pcMockup1}
                 alt="Solugent Dashboard Interface"
                 className="w-full h-auto"
               />
@@ -93,71 +92,58 @@ export default function SolugentShowcase() {
                 Pixel-Perfect Implementation
               </h2>
               <p className="text-gray-600 text-lg leading-relaxed">
-                Translating designs into code using Next.js and Tailwind CSS. I
-                ensured the application was responsive, performant, and
+                Translating designs into code using React.js and Tailwind CSS. 
+                I ensured the application was responsive, performant, and
                 maintained visual fidelity across all devices, from large
                 desktops to mobile screens.
               </p>
             </div>
           </div>
 
+          {/* Development 2 */}
+          <div className="max-w-7xl mx-auto px-4 md:px-8">
+          <div className="grid md:grid-cols-2 gap-16 items-center mb-24">
+            <div className="space-y-6">          
+              <p className="text-gray-600 text-lg leading-relaxed">
+                Every pixel mattered. I developed a systematic approach to breaking down complex UI layouts into reusable,
+                composable React components.
+              </p>
+            </div>
+            <div className="relative">
+              <Image
+                placeholder="blur"
+                width={900}
+                height={900}
+                src={pcMockup3}
+                alt="Solugent Landing Page Design"
+                className="w-full h-auto"
+              />
+            </div>
+          </div>
+          </div>
           {/* Mobile View */}
           <div className="flex flex-col items-center mb-24">
-            <div className="text-center max-w-2xl mb-12">
-              <div className="flex items-center justify-center gap-3 text-[#b58905] font-semibold mb-4">
-                <Layout className="w-6 h-6" />
-                <span>Responsive Design</span>
-              </div>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#3d352b] mb-4">
-                Seamless on Any Device
-              </h2>
-            </div>
-            <div className="relative max-w-sm mx-auto">
-              <div className="relative">
-                <Image
-                  placeholder="blur"
-                  height={1000}
-                  width={1000}
-                  src={phoneMockup1}
-                  alt="Mobile Responsive View"
-                  className="w-full h-auto"
-                />
-              </div>
-            </div>
-          </div>
-
-          {/* Gamification */}
-          <div className="bg-[#f8f1e6] rounded-3xl p-8 md:p-16 overflow-hidden relative">
-            <div className="grid md:grid-cols-2 gap-12 items-center relative z-10">
-              <div className="space-y-6">
-                <div className="flex items-center gap-3 text-[#b58905] font-semibold">
-                  <Sparkles className="w-6 h-6" />
-                  <span>Interactive Features</span>
-                </div>
-                <h2 className="text-3xl md:text-4xl font-bold text-[#3d352b]">
-                  Engaging Micro-Interactions
-                </h2>
-                <p className="text-[#5f564b] text-lg leading-relaxed">
-                  To add a touch of delight, I implemented a card-flipping
-                  mini-game within the website. Users can interact with the
-                  cards to reveal surprises, adding a layer of engagement and
-                  personality to the brand experience.
-                </p>
-              </div>
-              <div className="relative">
-                <div className="relative transform rotate-3 hover:rotate-0 transition-transform duration-500">
-                  <Image
-                    placeholder="blur"
-                    height={500}
-                    width={500}
-                    src={cardsImg}
-                    alt="Card Flip Game"
-                    className="w-full h-auto"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
+          <div className="text-center max-w-2xl mb-12">
+        <div className="flex items-center justify-center gap-3 text-[#b58905] font-semibold mb-4">
+      <Layout className="w-6 h-6" />
+      <span>Responsive Design</span>
+    </div>
+    <h2 className="text-3xl md:text-4xl font-bold text-[#3d352b] mb-4">
+      Seamless on Any Device
+    </h2>
+  </div>
+  {/* ↓ This is the key change */}
+  <div className="w-[320px] md:w-[380px] lg:w-[420px]">
+    <Image
+      placeholder="blur"
+      height={1200}
+      width={600}
+      src={phoneMockup2}
+      alt="Mobile Responsive View"
+      className="w-full h-auto"
+    />
+  </div>
+</div>
         </div>
       </section>
     </main>

@@ -1,43 +1,30 @@
-"use client";
-
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 // Imports for assets
-import solugentLogo from "./assets/solugent.png";
-import dinesphereLogo from "./assets/dinesphere.png";
-import brainydocsLogo from "./assets/brainydocs.png";
+import solugentLogo from "./assets/employra.png";
+import medorientaLogo from "./assets/medorienta.png";
 
 const projects = [
   {
-    id: "solugent",
-    title: "Solugent's Website",
+    id: "employra",
+    title: "Employra",
     description:
-      "An AI-powered tendering assistant helping businesses streamline bidding workflows and secure opportunities.",
+      "A job portal web app that connects job seekers with employers through an intuitive platform.",
     logo: solugentLogo,
-    link: "/showcase/solugent",
-    tags: ["Next.js", "Tailwind CSS", "Figma", "AI Integration"],
-  },
-
-  {
-    id: "dinesphere",
-    title: "DineSphere App",
-    description:
-      "A connected restaurant platform merging real-time engagement with immersive AR dining experiences.",
-    logo: dinesphereLogo,
-    link: "/showcase/dinesphere",
-    tags: ["Flutter", "Spring Boot", "AR Core", "PostgreSQL"],
+    link: "/showcase/employra",
+    tags: ["React.js", "Tailwind CSS","Node.js","PostgreSQL","Prisma ORM", "Figma"],
   },
   {
-    id: "brainydocs",
-    title: "BrainyDocs",
+    id: "MedOrienta",
+    title: "MedOrienta",
     description:
-      "An intelligent educational platform transforming documents into interactive learning experiences with the power of AI.",
-    logo: brainydocsLogo,
-    link: "/showcase/brainydocs",
-    tags: ["Next.js", "OpenAI API", "Tailwind CSS", "Prisma"],
+      "An intelligent SaaS medical platform integrating advanced appointment management, secure communication and includes an artificial intelligence module based on NLP",
+    logo: medorientaLogo,
+    link: "/showcase/medorienta",
+    tags: ["React.js","Node.js","Tailwind CSS","Prisma ORM","FastAPI", "NLP","PyTorch", "Figma","MySQL"],
   },
 ];
 

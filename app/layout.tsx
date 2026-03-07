@@ -33,6 +33,10 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Wassim Gueddari" }],
   creator: "Wassim Gueddari",
+  icons: {
+    icon: "/favicon.ico?v=20260307",
+    shortcut: "/favicon.ico?v=20260307",
+  },
 };
 
 export default function RootLayout({

@@ -9,10 +9,8 @@ export default function Home() {
   return (
     <div>
       <Hero />
-      <Companies />
       <About />
       <Timeline />
-      <Recommendations />
       <ContactCTA />
     </div>
   );
