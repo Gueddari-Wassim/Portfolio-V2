@@ -111,7 +111,7 @@ export default function BrainyDocsShowcase() {
                 Scheduling Control Panel
               </h2>
               <p className="text-gray-600 text-lg leading-relaxed">
-                Allows physicians to define recurring weekly time slots and one-time blocked periods,
+                Allows doctors to define recurring weekly time slots and one-time blocked periods,
                 ensuring patients can only book within available windows. Includes configurable
                 booking rules such as buffer time, minimum notice, same-day booking, and auto-acceptance
                 to fully automate appointment flow.
