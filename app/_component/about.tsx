@@ -16,7 +16,7 @@ const About = () => {
           {/* Content Column */}
           <div className="w-full max-w-4xl space-y-6 text-lg text-gray-700 leading-relaxed text-center">
             <p>
-              I&apos;m a Software Developer & consultant focusing on AI-enabled
+              I&apos;m an AI Software Developer & consultant focusing on AI-enabled
               and other backend/API-driven software—web & mobile apps and scalable solutions.
             </p>
             <p>
